@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__setVrFrustumCullMargin = {};
 gdjs.evtsExt__WebXR__setVrFrustumCullMargin.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__setVrFrustumCullMargin.userFunc0x1f714f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__setVrFrustumCullMargin.userFunc0x1f541e8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var sc = eventsFunctionContext.getArgument("RadiusScale");
 var mm = eventsFunctionContext.getArgument("MarginMeters");
@@ -21,7 +21,7 @@ gdjs.evtsExt__WebXR__setVrFrustumCullMargin.eventsList0 = function(runtimeScene,
 {
 
 
-gdjs.evtsExt__WebXR__setVrFrustumCullMargin.userFunc0x1f714f8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__setVrFrustumCullMargin.userFunc0x1f541e8(runtimeScene, eventsFunctionContext);
 
 }
 

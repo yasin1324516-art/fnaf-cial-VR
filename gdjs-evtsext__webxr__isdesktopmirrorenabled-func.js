@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled = {};
 gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled.userFunc0xdeb2a8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled.userFunc0xc57d08 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 eventsFunctionContext.returnValue = (gdjs._webxrVrMirrorEnabled !== false);
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled.eventsList0 = function(runtimeScene,
 {
 
 
-gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled.userFunc0xdeb2a8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__IsDesktopMirrorEnabled.userFunc0xc57d08(runtimeScene, eventsFunctionContext);
 
 }
 
