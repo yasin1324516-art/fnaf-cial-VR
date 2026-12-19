@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters = {};
 gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters.userFunc0xa63738 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters.userFunc0x14f2a58 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 eventsFunctionContext.returnValue = (typeof gdjs._webxrVrCullNearKeepMeters === 'number') ? gdjs._webxrVrCullNearKeepMeters : 5.0;
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters.eventsList0 = function(runtimeS
 {
 
 
-gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters.userFunc0xa63738(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrFrustumCullNearKeepMeters.userFunc0x14f2a58(runtimeScene, eventsFunctionContext);
 
 }
 
