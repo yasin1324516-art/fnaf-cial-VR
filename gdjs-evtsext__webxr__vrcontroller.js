@@ -305,7 +305,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.userFunc0x15e68e0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.userFunc0xf79a90 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -340,7 +340,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.userFunc0x15e68e0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.onCreatedContext.userFunc0xf79a90(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -426,7 +426,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.userFunc0x1787760 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.userFunc0x1220f60 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -547,7 +547,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.userFunc0x1787760(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPreEventsContext.userFunc0x1220f60(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -633,7 +633,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.userFunc0x15f83f0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.userFunc0xa38160 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -993,7 +993,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.userFunc0x15f83f0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.doStepPostEventsContext.userFunc0xa38160(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1079,7 +1079,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.userFunc0x15e6900 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.userFunc0x1220fc0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1120,7 +1120,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.userFunc0x15e6900(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.onDestroyContext.userFunc0x1220fc0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1206,7 +1206,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.idTo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.userFunc0x1630c18 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.userFunc0xa92010 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1220,7 +1220,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.even
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.userFunc0x1630c18(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsConnectedContext.userFunc0xa92010(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1306,7 +1306,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.userFunc0x15e62d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.userFunc0xa38198 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1320,7 +1320,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.userFunc0x15e62d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerPressedContext.userFunc0xa38198(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1406,7 +1406,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedCon
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.userFunc0x15f8178 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.userFunc0x1222950 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1420,7 +1420,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedCon
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.userFunc0x15f8178(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustPressedContext.userFunc0x1222950(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1506,7 +1506,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedCo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.userFunc0x15fc848 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.userFunc0xa92048 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1520,7 +1520,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedCo
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.userFunc0x15fc848(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsTriggerJustReleasedContext.userFunc0xa92048(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1606,7 +1606,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.id
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.userFunc0x1787798 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.userFunc0x1a6c630 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1620,7 +1620,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.ev
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.userFunc0x1787798(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripPressedContext.userFunc0x1a6c630(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1706,7 +1706,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContex
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.userFunc0x15ebac0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.userFunc0x1a6f830 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1720,7 +1720,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContex
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.userFunc0x15ebac0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustPressedContext.userFunc0x1a6f830(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1806,7 +1806,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.userFunc0x16309e0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.userFunc0x1220f68 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1820,7 +1820,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.userFunc0x16309e0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsGripJustReleasedContext.userFunc0x1220f68(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1906,7 +1906,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.userFunc0x1a6f858 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -1920,7 +1920,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedC
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonPressedContext.userFunc0x1a6f858(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2006,7 +2006,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPres
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.userFunc0x15fc850 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.userFunc0x1220fd0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2020,7 +2020,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPres
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.userFunc0x15fc850(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustPressedContext.userFunc0x1220fd0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2106,7 +2106,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustRele
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.userFunc0x17876b8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.userFunc0x1a6f8c0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2120,7 +2120,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustRele
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.userFunc0x17876b8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsPrimaryButtonJustReleasedContext.userFunc0x1a6f8c0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2206,7 +2206,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPresse
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.userFunc0x15e6348 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.userFunc0xa38488 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2220,7 +2220,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPresse
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.userFunc0x15e6348(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonPressedContext.userFunc0xa38488(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2306,7 +2306,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPr
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.userFunc0x15f8180 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.userFunc0x1220fd0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2320,7 +2320,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPr
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.userFunc0x15f8180(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustPressedContext.userFunc0x1220fd0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2406,7 +2406,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustRe
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.userFunc0x1791018 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.userFunc0x1a6f8c0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2420,7 +2420,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustRe
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.userFunc0x1791018(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsSecondaryButtonJustReleasedContext.userFunc0x1a6f8c0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2506,7 +2506,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.userFunc0x15e69c8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.userFunc0xa38478 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2520,7 +2520,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.userFunc0x15e69c8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonPressedContext.userFunc0xa38478(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2606,7 +2606,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressed
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.userFunc0x15e6a30 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.userFunc0x1220fd0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2620,7 +2620,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressed
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.userFunc0x15e6a30(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMenuButtonJustPressedContext.userFunc0x1220fd0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2706,7 +2706,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.userFunc0x15f8428 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.userFunc0x1220f68 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2720,7 +2720,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.userFunc0x15f8428(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickPressedContext.userFunc0x1220f68(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2806,7 +2806,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressed
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.userFunc0x1630cb0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.userFunc0x1222938 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2820,7 +2820,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressed
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.userFunc0x1630cb0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustPressedContext.userFunc0x1222938(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2906,7 +2906,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustRelease
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.userFunc0x1791058 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.userFunc0x1a6f8c0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -2920,7 +2920,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustRelease
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.userFunc0x1791058(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsThumbstickJustReleasedContext.userFunc0x1a6f8c0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3006,7 +3006,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.idToCallbac
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.userFunc0xa8e3c0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3020,7 +3020,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.eventsList0
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyXContext.userFunc0xa8e3c0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3106,7 +3106,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.idToCallbac
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.userFunc0x1791040 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.userFunc0xa38478 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3120,7 +3120,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.eventsList0
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.userFunc0x1791040(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.JoyYContext.userFunc0xa38478(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3206,7 +3206,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.idT
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.userFunc0xa8e3f0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3220,7 +3220,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.eve
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.TriggerValueContext.userFunc0xa8e3f0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3306,7 +3306,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.userFunc0x1630ab8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.userFunc0xa38488 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3320,7 +3320,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.userFunc0x1630ab8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.GripValueContext.userFunc0xa38488(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3406,7 +3406,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.userFunc0x1a6fd68 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3420,7 +3420,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityXContext.userFunc0x1a6fd68(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3506,7 +3506,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.userFunc0x15fc7e8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.userFunc0xa38488 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3520,7 +3520,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.userFunc0x15fc7e8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityYContext.userFunc0xa38488(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3606,7 +3606,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.userFunc0x1a6fd68 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3620,7 +3620,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VelocityZContext.userFunc0x1a6fd68(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3706,7 +3706,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.userFunc0x15fc798 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.userFunc0xa38428 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3720,7 +3720,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.userFunc0x15fc798(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityXContext.userFunc0xa38428(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3806,7 +3806,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.userFunc0x1787708 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.userFunc0x1a6fdf8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3820,7 +3820,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.userFunc0x1787708(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityYContext.userFunc0x1a6fdf8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3906,7 +3906,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.userFunc0x1790ff0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.userFunc0x1220cb8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -3920,7 +3920,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.userFunc0x1790ff0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.AngularVelocityZContext.userFunc0x1220cb8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4006,7 +4006,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.idToC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.userFunc0xa38160 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4023,7 +4023,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.event
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SwingSpeedContext.userFunc0xa38160(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4109,7 +4109,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.userFunc0x18d5e10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.userFunc0x1a6c5f8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4126,7 +4126,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.userFunc0x18d5e10(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.StabSpeedContext.userFunc0x1a6c5f8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4212,7 +4212,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.userFunc0x15fc958 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.userFunc0x1220f68 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4226,7 +4226,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.userFunc0x15fc958(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationXContext.userFunc0x1220f68(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4312,7 +4312,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.userFunc0x1791040 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.userFunc0x1a6fd10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4326,7 +4326,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.userFunc0x1791040(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationYContext.userFunc0x1a6fd10(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4412,7 +4412,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.idToCa
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.userFunc0x1787760 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.userFunc0x1a6f878 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4426,7 +4426,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.events
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.userFunc0x1787760(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationZContext.userFunc0x1a6f878(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4512,7 +4512,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.idToCall
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.userFunc0x1791038 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.userFunc0x1220fc0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4526,7 +4526,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.eventsLi
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.userFunc0x1791038(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirXContext.userFunc0x1220fc0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4612,7 +4612,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.idToCall
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.userFunc0x1787860 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.userFunc0x1a6f878 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4626,7 +4626,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.eventsLi
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.userFunc0x1787860(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirYContext.userFunc0x1a6f878(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4712,7 +4712,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.idToCall
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.userFunc0x15fc798 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.userFunc0x1220f68 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4726,7 +4726,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.eventsLi
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.userFunc0x15fc798(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RayDirZContext.userFunc0x1220f68(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4812,7 +4812,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.userFunc0x15ebbb0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.userFunc0x12229a0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4828,7 +4828,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.userFunc0x15ebbb0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableMagneticGrabContext.userFunc0x12229a0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -4914,7 +4914,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.userFunc0x178da88 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.userFunc0xa38160 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -4930,7 +4930,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.userFunc0x178da88(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableMagneticGrabContext.userFunc0xa38160(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5016,7 +5016,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.userFunc0x15e62d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.userFunc0x1a6f820 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5032,7 +5032,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.userFunc0x15e62d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserPointerContext.userFunc0x1a6f820(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5118,7 +5118,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.userFunc0x1790bd0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.userFunc0xa38160 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5134,7 +5134,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.userFunc0x1790bd0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserPointerContext.userFunc0xa38160(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5220,7 +5220,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.id
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.userFunc0x15e6280 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.userFunc0xf79a10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5245,7 +5245,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.ev
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.userFunc0x15e6280(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserColorContext.userFunc0xf79a10(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5332,7 +5332,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.idToC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.userFunc0x1630b00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.userFunc0x1220fb0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5346,7 +5346,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.event
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.userFunc0x1630b00(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserColorContext.userFunc0x1220fb0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5433,7 +5433,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.i
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.userFunc0x15e6940 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.userFunc0xa8e678 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5457,7 +5457,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.e
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.userFunc0x15e6940(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserLengthContext.userFunc0xa8e678(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5544,7 +5544,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.idTo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.userFunc0x15ebba0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.userFunc0x1a6fa18 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5558,7 +5558,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.even
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.userFunc0x15ebba0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserLengthContext.userFunc0x1a6fa18(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5644,7 +5644,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthCo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.userFunc0x1630bf8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.userFunc0xa8e438 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5663,7 +5663,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthCo
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.userFunc0x1630bf8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetTargetingRayLengthContext.userFunc0xa8e438(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5750,7 +5750,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.userFunc0x1787708 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.userFunc0x1a6fb88 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5764,7 +5764,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.userFunc0x1787708(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.TargetingRayLengthContext.userFunc0x1a6fb88(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5850,7 +5850,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.userFunc0x1630bf8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.userFunc0x10517b0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5868,7 +5868,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.userFunc0x1630bf8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserPitchOffsetContext.userFunc0x10517b0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -5955,7 +5955,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.userFunc0x15e62d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.userFunc0x1220f10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -5969,7 +5969,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.userFunc0x15e62d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserPitchOffsetContext.userFunc0x1220f10(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6055,7 +6055,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeomet
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.userFunc0x1630b20 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.userFunc0xf79ac8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6071,7 +6071,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeomet
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.userFunc0x1630b20(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserStopAtGeometryContext.userFunc0xf79ac8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6157,7 +6157,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeome
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.userFunc0x1787798 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.userFunc0x1220f40 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6173,7 +6173,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeome
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.userFunc0x1787798(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserStopAtGeometryContext.userFunc0x1220f40(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6259,7 +6259,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.userFunc0x1630bf8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.userFunc0x1220d00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6274,7 +6274,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.userFunc0x1630bf8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserStopAtGeometryContext.userFunc0x1220d00(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6360,7 +6360,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerCon
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.userFunc0x1790e18 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.userFunc0x1051790 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6376,7 +6376,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerCon
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.userFunc0x1790e18(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.EnableLaserHitMarkerContext.userFunc0x1051790(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6462,7 +6462,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerCo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.userFunc0x1787730 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.userFunc0xf79a38 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6478,7 +6478,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerCo
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.userFunc0x1787730(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.DisableLaserHitMarkerContext.userFunc0xf79a38(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6564,7 +6564,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledCo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.userFunc0x1790c08 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.userFunc0x1051790 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6579,7 +6579,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledCo
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.userFunc0x1790c08(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerEnabledContext.userFunc0x1051790(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6665,7 +6665,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeCo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.userFunc0x1787748 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.userFunc0x10517b0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6689,7 +6689,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeCo
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.userFunc0x1787748(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetLaserHitMarkerSizeContext.userFunc0x10517b0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6776,7 +6776,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.userFunc0x1630ab8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.userFunc0x1222950 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6790,7 +6790,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.userFunc0x1630ab8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitMarkerSizeContext.userFunc0x1222950(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6876,7 +6876,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.userFunc0x15e62d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.userFunc0xa91ec8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6890,7 +6890,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryC
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.userFunc0x15e62d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsLaserHittingGeometryContext.userFunc0xa91ec8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -6976,7 +6976,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.userFunc0x1791018 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.userFunc0x1222938 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -6990,7 +6990,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.userFunc0x1791018(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitDistanceContext.userFunc0x1222938(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7076,7 +7076,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.i
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.userFunc0x15e6940 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.userFunc0xcf6d08 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7096,7 +7096,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.e
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.userFunc0x15e6940(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointXContext.userFunc0xcf6d08(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7182,7 +7182,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.i
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.userFunc0x15e62d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.userFunc0x1222938 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7202,7 +7202,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.e
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.userFunc0x15e62d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointYContext.userFunc0x1222938(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7288,7 +7288,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.i
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.userFunc0x1630ab8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.userFunc0x1222910 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7308,7 +7308,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.e
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.userFunc0x1630ab8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserHitPointZContext.userFunc0x1222910(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7394,7 +7394,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveCon
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.userFunc0x15e69a8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.userFunc0x1220f10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7408,7 +7408,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveCon
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.userFunc0x15e69a8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.IsMagneticGrabActiveContext.userFunc0x1220f10(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7494,7 +7494,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.userFunc0x15e62a0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.userFunc0x1a6fc10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7525,7 +7525,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.userFunc0x15e62a0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.VibrateJoystickContext.userFunc0x1a6fc10(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7613,7 +7613,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthCo
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.userFunc0x15e6940 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.userFunc0xf79d50 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7636,7 +7636,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthCo
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.userFunc0x15e6940(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabLengthContext.userFunc0xf79d50(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7723,7 +7723,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.userFunc0x15fc800 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.userFunc0x1220ce0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7737,7 +7737,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.userFunc0x15fc800(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabLengthContext.userFunc0x1220ce0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7823,7 +7823,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorTol
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.userFunc0x1787748 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.userFunc0xf79de8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7846,7 +7846,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorTol
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.userFunc0x1787748(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetMagneticGrabErrorToleranceContext.userFunc0xf79de8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -7933,7 +7933,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorTolera
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.userFunc0x1790ff0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.userFunc0xf79b88 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -7947,7 +7947,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorTolera
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.userFunc0x1790ff0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabErrorToleranceContext.userFunc0xf79b88(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8033,7 +8033,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.idToC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.userFunc0x15e6328 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.userFunc0x1a6c620 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8047,7 +8047,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.event
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.userFunc0x15e6328(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.HandednessContext.userFunc0x1a6c620(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8133,7 +8133,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.idToC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.userFunc0x1790ff0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.userFunc0xf79ad0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8150,7 +8150,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.event
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.userFunc0x1790ff0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetXContext.userFunc0xf79ad0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8237,7 +8237,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.idToCall
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.userFunc0x15e6940 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.userFunc0x1220ce0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8251,7 +8251,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.eventsLi
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.userFunc0x15e6940(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetXContext.userFunc0x1220ce0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8337,7 +8337,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.idToC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.userFunc0x15f04d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.userFunc0x1a6fad8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8354,7 +8354,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.event
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.userFunc0x15f04d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetYContext.userFunc0x1a6fad8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8441,7 +8441,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.idToCall
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.userFunc0x15fca10 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.userFunc0x1a6c5d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8455,7 +8455,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.eventsLi
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.userFunc0x15fca10(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetYContext.userFunc0x1a6c5d0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8541,7 +8541,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.idToC
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.userFunc0x15f8118 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.userFunc0xa8f4c8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8558,7 +8558,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.event
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.userFunc0x15f8118(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetOffsetZContext.userFunc0xa8f4c8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8645,7 +8645,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.idToCall
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.userFunc0x1630cd8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.userFunc0x1a6c658 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8659,7 +8659,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.eventsLi
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.userFunc0x1630cd8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.OffsetZContext.userFunc0x1a6c658(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8745,7 +8745,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.userFunc0x1787740 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.userFunc0xdfe658 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8762,7 +8762,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.userFunc0x1787740(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetXContext.userFunc0xdfe658(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8849,7 +8849,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.userFunc0x15f83e8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.userFunc0xa91de0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8863,7 +8863,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.userFunc0x15f83e8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetXContext.userFunc0xa91de0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -8949,7 +8949,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.userFunc0x15fc9d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.userFunc0x1220528 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -8966,7 +8966,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.userFunc0x15fc9d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetYContext.userFunc0x1220528(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9053,7 +9053,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.userFunc0x15e62d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.userFunc0x1220d38 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9067,7 +9067,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.userFunc0x15e62d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetYContext.userFunc0x1220d38(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9153,7 +9153,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.userFunc0x1790ff0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.userFunc0x1a6c630 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9170,7 +9170,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.userFunc0x1790ff0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.SetRotationOffsetZContext.userFunc0x1a6c630(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9257,7 +9257,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.userFunc0x15e62a8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.userFunc0xdfe648 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9271,7 +9271,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.userFunc0x15e62a8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.RotationOffsetZContext.userFunc0xdfe648(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9357,7 +9357,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContex
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.userFunc0x1790c08 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.userFunc0xa91d88 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9378,7 +9378,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContex
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.userFunc0x1790c08(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrateRotationContext.userFunc0xa91d88(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9464,7 +9464,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewConte
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.userFunc0x15e69a0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.userFunc0xa91dc0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9485,7 +9485,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewConte
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.userFunc0x15e69a0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.CalibrationPreviewContext.userFunc0xa91dc0(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9571,7 +9571,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.idT
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.userFunc0x1791040 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.userFunc0xdfe648 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9586,7 +9586,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.eve
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.userFunc0x1791040(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.LaserEnabledContext.userFunc0xdfe648(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -9672,7 +9672,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledCont
 gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.userFunc0x1790bf0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.userFunc0xa91d88 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -9687,7 +9687,7 @@ gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledCont
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.GDObjectObjects1;
-gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.userFunc0x1790bf0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrController.VrController.prototype.MagneticGrabEnabledContext.userFunc0xa91d88(runtimeScene, objects, eventsFunctionContext);
 
 }
 
