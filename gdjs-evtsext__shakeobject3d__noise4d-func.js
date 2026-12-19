@@ -9,7 +9,7 @@ gdjs.evtsExt__ShakeObject3D__Noise4d = {};
 gdjs.evtsExt__ShakeObject3D__Noise4d.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ShakeObject3D__Noise4d.userFunc0xc93478 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ShakeObject3D__Noise4d.userFunc0x9fe7b0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const name = eventsFunctionContext.getArgument("Name");
 const x = eventsFunctionContext.getArgument("X");
@@ -24,7 +24,7 @@ gdjs.evtsExt__ShakeObject3D__Noise4d.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__ShakeObject3D__Noise4d.userFunc0xc93478(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ShakeObject3D__Noise4d.userFunc0x9fe7b0(runtimeScene, eventsFunctionContext);
 
 }
 
