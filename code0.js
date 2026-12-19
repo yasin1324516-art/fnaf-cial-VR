@@ -1054,7 +1054,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNoObjects2Objects = Hashtable.new
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects = Hashtable.newFrom({"New": gdjs.NightCode.GDNewObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects = Hashtable.newFrom({"New": gdjs.NightCode.GDNewObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects = Hashtable.newFrom({"New": gdjs.NightCode.GDNewObjects2});
-gdjs.NightCode.userFunc0x1240110 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xac8ec0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -1068,7 +1068,7 @@ gdjs.NightCode.eventsList12 = function(runtimeScene, asyncObjectsList) {
 {
 
 
-gdjs.NightCode.userFunc0x1240110(runtimeScene);
+gdjs.NightCode.userFunc0xac8ec0(runtimeScene);
 
 }
 
@@ -1154,7 +1154,7 @@ gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCo
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects1Objects = Hashtable.newFrom({"Ok": gdjs.NightCode.GDOkObjects1});
-gdjs.NightCode.userFunc0x1934700 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x185f1a0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -1168,7 +1168,7 @@ gdjs.NightCode.eventsList15 = function(runtimeScene, asyncObjectsList) {
 {
 
 
-gdjs.NightCode.userFunc0x1934700(runtimeScene);
+gdjs.NightCode.userFunc0x185f1a0(runtimeScene);
 
 }
 
@@ -3435,12 +3435,12 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), 
 }
 
 
-};gdjs.NightCode.userFunc0xede1a8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xa176c8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const r = runtimeScene.getGame().getRenderer().getThreeRenderer();
 r.xr.setFramebufferScaleFactor(0.75);   // 1 = وضوح کامل؛ 0.6 تا 0.8 سبک‌تر
 };
-gdjs.NightCode.userFunc0x17994f0 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1263ef8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // === VR near/far fix (undo double division + bypass plugin's closure) ===
 var tr = runtimeScene.getGame().getRenderer().getThreeRenderer();
@@ -3468,7 +3468,7 @@ if (sess && !sess._vrNearFarFixed) {
     console.log('[VR Fix] near/far forced to', gdjs._webxrVrXrNear, '/', gdjs._webxrVrXrFar);
 }
 };
-gdjs.NightCode.userFunc0x11b26f0 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x192a740 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const r  = runtimeScene.getGame().getRenderer().getThreeRenderer();
 const sc = runtimeScene.getLayer("").getRenderer().getThreeScene();
@@ -3492,7 +3492,7 @@ gdjs.NightCode.eventsList22 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0xede1a8(runtimeScene);
+gdjs.NightCode.userFunc0xa176c8(runtimeScene);
 
 }
 
@@ -3500,7 +3500,7 @@ gdjs.NightCode.userFunc0xede1a8(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x17994f0(runtimeScene);
+gdjs.NightCode.userFunc0x1263ef8(runtimeScene);
 
 }
 
@@ -3508,12 +3508,12 @@ gdjs.NightCode.userFunc0x17994f0(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x11b26f0(runtimeScene);
+gdjs.NightCode.userFunc0x192a740(runtimeScene);
 
 }
 
 
-};gdjs.NightCode.userFunc0x166bf10 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x185b970 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -3582,7 +3582,7 @@ gdjs.copyArray(runtimeScene.getObjects("Loop"), gdjs.NightCode.GDLoopObjects2);
 {
 
 
-gdjs.NightCode.userFunc0x166bf10(runtimeScene);
+gdjs.NightCode.userFunc0x185b970(runtimeScene);
 
 }
 
@@ -4095,7 +4095,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs
 }
 
 
-};gdjs.NightCode.userFunc0xf46528 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1ec4320 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -4237,7 +4237,7 @@ gdjs.copyArray(gdjs.NightCode.GDRedTinySwordsPixelSliderObjects1, gdjs.NightCode
 {
 
 
-gdjs.NightCode.userFunc0xf46528(runtimeScene);
+gdjs.NightCode.userFunc0x1ec4320(runtimeScene);
 
 }
 
@@ -4543,7 +4543,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs
 }
 
 
-};gdjs.NightCode.userFunc0xc9d4a8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1a6a390 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "GoldFredBear_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4562,7 +4562,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x2019128 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xe6d588 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "FredBear_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4581,7 +4581,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1e42280 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x11683a0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Bonnie_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4600,7 +4600,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1855180 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xb6bb50 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Chika_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4619,7 +4619,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0xc5f068 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xa7d0e0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Endo_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4638,7 +4638,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0xa129f8 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xd354f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Puppet_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4662,7 +4662,7 @@ gdjs.NightCode.eventsList46 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0xc9d4a8(runtimeScene);
+gdjs.NightCode.userFunc0x1a6a390(runtimeScene);
 
 }
 
@@ -4670,7 +4670,7 @@ gdjs.NightCode.userFunc0xc9d4a8(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x2019128(runtimeScene);
+gdjs.NightCode.userFunc0xe6d588(runtimeScene);
 
 }
 
@@ -4678,7 +4678,7 @@ gdjs.NightCode.userFunc0x2019128(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1e42280(runtimeScene);
+gdjs.NightCode.userFunc0x11683a0(runtimeScene);
 
 }
 
@@ -4686,7 +4686,7 @@ gdjs.NightCode.userFunc0x1e42280(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1855180(runtimeScene);
+gdjs.NightCode.userFunc0xb6bb50(runtimeScene);
 
 }
 
@@ -4694,7 +4694,7 @@ gdjs.NightCode.userFunc0x1855180(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0xc5f068(runtimeScene);
+gdjs.NightCode.userFunc0xa7d0e0(runtimeScene);
 
 }
 
@@ -4702,7 +4702,7 @@ gdjs.NightCode.userFunc0xc5f068(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0xa129f8(runtimeScene);
+gdjs.NightCode.userFunc0xd354f0(runtimeScene);
 
 }
 
@@ -5414,7 +5414,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2.5)
 }
 
 
-};gdjs.NightCode.userFunc0xba3550 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xd061b8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -5428,7 +5428,7 @@ gdjs.NightCode.eventsList61 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0xba3550(runtimeScene);
+gdjs.NightCode.userFunc0xd061b8(runtimeScene);
 
 }
 
@@ -8087,37 +8087,48 @@ gdjs.NightCode.eventsList64(runtimeScene);} //End of subevents
 
 gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects2);
 
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.NightCode.GDPuppetObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDPuppetObjects2[i].isVisible() ) {
-        isConditionTrue_0 = true;
-        gdjs.NightCode.GDPuppetObjects2[k] = gdjs.NightCode.GDPuppetObjects2[i];
-        ++k;
-    }
-}
-gdjs.NightCode.GDPuppetObjects2.length = k;
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(28257708);
-}
-}
-if (isConditionTrue_0) {
-{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(gdjs.randomInRange(1, 5));
-}
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects2);
-
 elseEventsChainSatisfied = false;
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(7).getAsNumber() == gdjs.evtTools.variable.getVariableNumber(runtimeScene.getGame().getVariables().get("Key1")));
+{let isConditionTrue_1 = false;
+isConditionTrue_0 = false;
+{
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(5).getAsNumber() == 1);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(5).getAsNumber() == 2);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(5).getAsNumber() == 3);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(5).getAsNumber() == 4);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+{isConditionTrue_1 = (runtimeScene.getGame().getVariables().getFromIndex(5).getAsNumber() == 5);
+}
+if(isConditionTrue_1) {
+    isConditionTrue_0 = true;
+}
+}
+{
+}
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -8140,8 +8151,6 @@ gdjs.copyArray(runtimeScene.getObjects("D1L2"), gdjs.NightCode.GDD1L2Objects2);
 {for(var i = 0, len = gdjs.NightCode.GDD1L2Objects2.length ;i < len;++i) {
     gdjs.NightCode.GDD1L2Objects2[i].getBehavior("Object3D").setZ(128);
 }
-}
-{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(-1);
 }
 elseEventsChainSatisfied = true;
 }
@@ -13074,7 +13083,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.userFunc0x1eb4c78 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x195ded0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const list = runtimeScene.getObjects("gas_mask");
 if (!list || list.length === 0) return;
@@ -13092,7 +13101,7 @@ m._lx = x; m._ly = y; m._lz = z; // موقعیت فریم قبل، روی خود
 
 m.getVariables().get("moved").setNumber(moved ? 1 : 0);
 };
-gdjs.NightCode.userFunc0xc5eb78 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1726af0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // جهت شنونده = چرخش gas_mask (هر فریم)
 const list = runtimeScene.getObjects("gas_mask");
@@ -13252,7 +13261,7 @@ let elseEventsChainSatisfied = false;
 {
 
 
-gdjs.NightCode.userFunc0x1eb4c78(runtimeScene);
+gdjs.NightCode.userFunc0x195ded0(runtimeScene);
 
 }
 
@@ -13260,7 +13269,7 @@ gdjs.NightCode.userFunc0x1eb4c78(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0xc5eb78(runtimeScene);
+gdjs.NightCode.userFunc0x1726af0(runtimeScene);
 
 }
 
@@ -13327,7 +13336,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.userFunc0x101de80 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x101ff18 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -13853,7 +13862,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs
 {
 
 
-gdjs.NightCode.userFunc0x101de80(runtimeScene);
+gdjs.NightCode.userFunc0x101ff18(runtimeScene);
 
 }
 
@@ -13918,7 +13927,7 @@ gdjs.NightCode.eventsList124(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.NightCode.userFunc0xca8400 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x16d1990 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -14503,7 +14512,7 @@ gdjs.NightCode.eventsList132 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0xca8400(runtimeScene);
+gdjs.NightCode.userFunc0x16d1990(runtimeScene);
 
 }
 
@@ -14684,7 +14693,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x1a72a10 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x154c928 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -15269,7 +15278,7 @@ gdjs.NightCode.eventsList139 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x1a72a10(runtimeScene);
+gdjs.NightCode.userFunc0x154c928(runtimeScene);
 
 }
 
@@ -15450,7 +15459,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x104dd68 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x18f8dc8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -16171,7 +16180,7 @@ gdjs.NightCode.eventsList149 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x104dd68(runtimeScene);
+gdjs.NightCode.userFunc0x18f8dc8(runtimeScene);
 
 }
 
@@ -16393,7 +16402,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x1e98c30 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1e94160 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -17114,7 +17123,7 @@ gdjs.NightCode.eventsList159 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x1e98c30(runtimeScene);
+gdjs.NightCode.userFunc0x1e94160(runtimeScene);
 
 }
 
