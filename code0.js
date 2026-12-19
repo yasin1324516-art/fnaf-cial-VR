@@ -1048,7 +1048,7 @@ gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNoObjects2Objects = Hashtable.new
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects = Hashtable.newFrom({"New": gdjs.NightCode.GDNewObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects = Hashtable.newFrom({"New": gdjs.NightCode.GDNewObjects2});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDNewObjects2Objects = Hashtable.newFrom({"New": gdjs.NightCode.GDNewObjects2});
-gdjs.NightCode.userFunc0xd92258 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xb86bf8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -1062,7 +1062,7 @@ gdjs.NightCode.eventsList12 = function(runtimeScene, asyncObjectsList) {
 {
 
 
-gdjs.NightCode.userFunc0xd92258(runtimeScene);
+gdjs.NightCode.userFunc0xb86bf8(runtimeScene);
 
 }
 
@@ -1148,7 +1148,7 @@ gdjs.copyArray(runtimeScene.getObjects("RedTinySwordsPixelSlider"), gdjs.NightCo
 
 
 };gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDOkObjects1Objects = Hashtable.newFrom({"Ok": gdjs.NightCode.GDOkObjects1});
-gdjs.NightCode.userFunc0xd04c48 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xbbde50 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -1162,7 +1162,7 @@ gdjs.NightCode.eventsList15 = function(runtimeScene, asyncObjectsList) {
 {
 
 
-gdjs.NightCode.userFunc0xd04c48(runtimeScene);
+gdjs.NightCode.userFunc0xbbde50(runtimeScene);
 
 }
 
@@ -3429,12 +3429,12 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), 
 }
 
 
-};gdjs.NightCode.userFunc0x193db90 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xb9e7d0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const r = runtimeScene.getGame().getRenderer().getThreeRenderer();
 r.xr.setFramebufferScaleFactor(0.75);   // 1 = وضوح کامل؛ 0.6 تا 0.8 سبک‌تر
 };
-gdjs.NightCode.userFunc0xdbf998 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1e06340 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // === VR near/far fix (undo double division + bypass plugin's closure) ===
 var tr = runtimeScene.getGame().getRenderer().getThreeRenderer();
@@ -3462,7 +3462,7 @@ if (sess && !sess._vrNearFarFixed) {
     console.log('[VR Fix] near/far forced to', gdjs._webxrVrXrNear, '/', gdjs._webxrVrXrFar);
 }
 };
-gdjs.NightCode.userFunc0x1231c30 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1da2b38 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const r  = runtimeScene.getGame().getRenderer().getThreeRenderer();
 const sc = runtimeScene.getLayer("").getRenderer().getThreeScene();
@@ -3486,7 +3486,7 @@ gdjs.NightCode.eventsList22 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x193db90(runtimeScene);
+gdjs.NightCode.userFunc0xb9e7d0(runtimeScene);
 
 }
 
@@ -3494,7 +3494,7 @@ gdjs.NightCode.userFunc0x193db90(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0xdbf998(runtimeScene);
+gdjs.NightCode.userFunc0x1e06340(runtimeScene);
 
 }
 
@@ -3502,12 +3502,12 @@ gdjs.NightCode.userFunc0xdbf998(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1231c30(runtimeScene);
+gdjs.NightCode.userFunc0x1da2b38(runtimeScene);
 
 }
 
 
-};gdjs.NightCode.userFunc0xc5a3f0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xe2cf90 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -3576,7 +3576,7 @@ gdjs.copyArray(runtimeScene.getObjects("Loop"), gdjs.NightCode.GDLoopObjects2);
 {
 
 
-gdjs.NightCode.userFunc0xc5a3f0(runtimeScene);
+gdjs.NightCode.userFunc0xe2cf90(runtimeScene);
 
 }
 
@@ -3934,7 +3934,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs
 }
 
 
-};gdjs.NightCode.userFunc0xe97c68 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xc356f8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   const MAX = 5;
@@ -4076,7 +4076,7 @@ gdjs.copyArray(gdjs.NightCode.GDRedTinySwordsPixelSliderObjects1, gdjs.NightCode
 {
 
 
-gdjs.NightCode.userFunc0xe97c68(runtimeScene);
+gdjs.NightCode.userFunc0xc356f8(runtimeScene);
 
 }
 
@@ -4382,7 +4382,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs
 }
 
 
-};gdjs.NightCode.userFunc0x1530e50 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0xc70928 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "GoldFredBear_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4401,7 +4401,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1528b48 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xc44830 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "FredBear_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4420,7 +4420,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1e91cf0 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1526e88 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Bonnie_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4439,7 +4439,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x12ba618 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xdbf998 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Chika_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4458,7 +4458,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0xf68820 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1ec6140 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Endo_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4477,7 +4477,7 @@ for (const o of runtimeScene.getObjects(OBJ)) {
   root.__onTop = found;    // اگر مدل هنوز لود نشده بود، فریم بعد دوباره امتحان می‌کند
 }
 };
-gdjs.NightCode.userFunc0x1d7f760 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0x1d55fe8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const OBJ = "Puppet_JS";   // اسم آبجکت جامپ‌اسکر
 const ORDER = 999;         // هرچه بزرگ‌تر، دیرتر رسم می‌شود
@@ -4501,7 +4501,7 @@ gdjs.NightCode.eventsList42 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x1530e50(runtimeScene);
+gdjs.NightCode.userFunc0xc70928(runtimeScene);
 
 }
 
@@ -4509,7 +4509,7 @@ gdjs.NightCode.userFunc0x1530e50(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1528b48(runtimeScene);
+gdjs.NightCode.userFunc0xc44830(runtimeScene);
 
 }
 
@@ -4517,7 +4517,7 @@ gdjs.NightCode.userFunc0x1528b48(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1e91cf0(runtimeScene);
+gdjs.NightCode.userFunc0x1526e88(runtimeScene);
 
 }
 
@@ -4525,7 +4525,7 @@ gdjs.NightCode.userFunc0x1e91cf0(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x12ba618(runtimeScene);
+gdjs.NightCode.userFunc0xdbf998(runtimeScene);
 
 }
 
@@ -4533,7 +4533,7 @@ gdjs.NightCode.userFunc0x12ba618(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0xf68820(runtimeScene);
+gdjs.NightCode.userFunc0x1ec6140(runtimeScene);
 
 }
 
@@ -4541,7 +4541,7 @@ gdjs.NightCode.userFunc0xf68820(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0x1d7f760(runtimeScene);
+gdjs.NightCode.userFunc0x1d55fe8(runtimeScene);
 
 }
 
@@ -5253,7 +5253,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2.5)
 }
 
 
-};gdjs.NightCode.userFunc0x1af81a8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1a6c930 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 try {
   localStorage.removeItem("MyGame_Nights");
@@ -5267,7 +5267,7 @@ gdjs.NightCode.eventsList57 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x1af81a8(runtimeScene);
+gdjs.NightCode.userFunc0x1a6c930(runtimeScene);
 
 }
 
@@ -5634,13 +5634,18 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDEndo_9595JSObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+{for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
+    gdjs.NightCode.GDbuttonObjects2[i].deleteFromScene(runtimeScene);
+}
+}
 {gdjs.evtTools.debuggerTools.log("Endo", "warning", "JS");
 }
 {gdjs.evtTools.sound.setGlobalVolume(runtimeScene, 100);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(9).setString("");
 }
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.01);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDEndo_9595JSObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDEndo_9595JSObjects2[i].hide(false);
@@ -5845,6 +5850,11 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("FFreddy"), gdjs.NightCode.GDFFreddyObjects2);
 /* Reuse gdjs.NightCode.GDFredBear_9595JSObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+{for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
+    gdjs.NightCode.GDbuttonObjects2[i].deleteFromScene(runtimeScene);
+}
+}
 {gdjs.evtTools.debuggerTools.log("FFreddy", "warning", "JS");
 }
 {for(var i = 0, len = gdjs.NightCode.GDFFreddyObjects2.length ;i < len;++i) {
@@ -5855,7 +5865,7 @@ gdjs.copyArray(runtimeScene.getObjects("FFreddy"), gdjs.NightCode.GDFFreddyObjec
 }
 {runtimeScene.getScene().getVariables().getFromIndex(9).setString("");
 }
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.01);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDFredBear_9595JSObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDFredBear_9595JSObjects2[i].hide(false);
@@ -6037,13 +6047,18 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDBonnie_9595JSObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+{for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
+    gdjs.NightCode.GDbuttonObjects2[i].deleteFromScene(runtimeScene);
+}
+}
 {gdjs.evtTools.debuggerTools.log("Bonnie", "warning", "JS");
 }
 {gdjs.evtTools.sound.setGlobalVolume(runtimeScene, 100);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(9).setString("");
 }
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.01);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDBonnie_9595JSObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDBonnie_9595JSObjects2[i].hide(false);
@@ -6225,13 +6240,18 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDGoldFredBear_9595JSObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+{for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
+    gdjs.NightCode.GDbuttonObjects2[i].deleteFromScene(runtimeScene);
+}
+}
 {gdjs.evtTools.debuggerTools.log("freddy", "warning", "JS");
 }
 {gdjs.evtTools.sound.setGlobalVolume(runtimeScene, 100);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(9).setString("");
 }
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.01);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDGoldFredBear_9595JSObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDGoldFredBear_9595JSObjects2[i].getBehavior("Animation").resumeAnimation();
@@ -6413,7 +6433,12 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDChika_9595JSObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
 gdjs.copyArray(runtimeScene.getObjects("chika"), gdjs.NightCode.GDchikaObjects2);
+{for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
+    gdjs.NightCode.GDbuttonObjects2[i].deleteFromScene(runtimeScene);
+}
+}
 {gdjs.evtTools.debuggerTools.log("chika", "warning", "JS");
 }
 {for(var i = 0, len = gdjs.NightCode.GDchikaObjects2.length ;i < len;++i) {
@@ -6424,7 +6449,7 @@ gdjs.copyArray(runtimeScene.getObjects("chika"), gdjs.NightCode.GDchikaObjects2)
 }
 {runtimeScene.getScene().getVariables().getFromIndex(9).setString("");
 }
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.01);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDChika_9595JSObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDChika_9595JSObjects2[i].getBehavior("Animation").resumeAnimation();
@@ -6607,6 +6632,11 @@ isConditionTrue_0 = !(gdjs.evtTools.sound.isSoundOnChannelPlaying(runtimeScene, 
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects2);
 /* Reuse gdjs.NightCode.GDPuppet_9595JSObjects2 */
+gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
+{for(var i = 0, len = gdjs.NightCode.GDbuttonObjects2.length ;i < len;++i) {
+    gdjs.NightCode.GDbuttonObjects2[i].deleteFromScene(runtimeScene);
+}
+}
 {gdjs.evtTools.debuggerTools.log("Puppet", "warning", "JS");
 }
 {for(var i = 0, len = gdjs.NightCode.GDPuppetObjects2.length ;i < len;++i) {
@@ -6617,7 +6647,7 @@ gdjs.copyArray(runtimeScene.getObjects("Puppet"), gdjs.NightCode.GDPuppetObjects
 }
 {runtimeScene.getScene().getVariables().getFromIndex(9).setString("");
 }
-{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.01);
+{gdjs.evtTools.camera.setLayerEffectDoubleParameter(runtimeScene, "", "ExponentialFog", "density", 0.1);
 }
 {for(var i = 0, len = gdjs.NightCode.GDPuppet_9595JSObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDPuppet_9595JSObjects2[i].hide(false);
@@ -8260,7 +8290,7 @@ gdjs.NightCode.GDbuttonObjects2.length = k;
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDbuttonObjects2 */
-{gdjs.evtTools.tween.tweenNumberEffectPropertyTween(runtimeScene, "fan", 0.4, "", "ExponentialFog", "density", runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 50);
+{gdjs.evtTools.tween.tweenNumberEffectPropertyTween(runtimeScene, "fan", 0.2, "", "ExponentialFog", "density", runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 50);
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "3a1881db00e59b5b40d94d9d399bc6b31af9b368b37475316e852aa92bee138d_Walk_05.wav", false, 5, 1);
 }
@@ -8431,6 +8461,17 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
     }
 }
 gdjs.NightCode.GDbuttonObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
+    if ( gdjs.NightCode.GDbuttonObjects2[i].getVariableNumber(gdjs.NightCode.GDbuttonObjects2[i].getVariables().getFromIndex(0)) < 100 ) {
+        isConditionTrue_0 = true;
+        gdjs.NightCode.GDbuttonObjects2[k] = gdjs.NightCode.GDbuttonObjects2[i];
+        ++k;
+    }
+}
+gdjs.NightCode.GDbuttonObjects2.length = k;
+}
 if (!elseEventsChainSatisfied && isConditionTrue_0) {
 
 { //Subevents
@@ -10108,7 +10149,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 10 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 3 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10147,7 +10188,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 5 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 2 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10190,7 +10231,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 3 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 1 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10235,7 +10276,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 12 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 2 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10274,7 +10315,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 15 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 3 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10317,7 +10358,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 17 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 4 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10365,7 +10406,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 7 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 4 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10447,7 +10488,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects3.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 12 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects3[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects3[i].getVariables().getFromIndex(0)) == 5 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects3[k] = gdjs.NightCode.GDCNTRLcamObjects3[i];
         ++k;
@@ -10490,7 +10531,7 @@ gdjs.copyArray(runtimeScene.getObjects("CNTRLcam"), gdjs.NightCode.GDCNTRLcamObj
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.NightCode.GDCNTRLcamObjects2.length;i<l;++i) {
-    if ( gdjs.NightCode.GDCNTRLcamObjects2[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects2[i].getVariables().getFromIndex(0)) == 10 ) {
+    if ( gdjs.NightCode.GDCNTRLcamObjects2[i].getVariableNumber(gdjs.NightCode.GDCNTRLcamObjects2[i].getVariables().getFromIndex(0)) == 6 ) {
         isConditionTrue_0 = true;
         gdjs.NightCode.GDCNTRLcamObjects2[k] = gdjs.NightCode.GDCNTRLcamObjects2[i];
         ++k;
@@ -10539,6 +10580,10 @@ gdjs.NightCode.eventsList97(runtimeScene);} //End of subevents
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects3Objects = Hashtable.newFrom({"L_Hand2": gdjs.NightCode.GDL_9595Hand2Objects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects3Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects3});
 gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595Hand3Objects3Objects = Hashtable.newFrom({"R_Hand3": gdjs.NightCode.GDR_9595Hand3Objects3});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects2Objects = Hashtable.newFrom({"L_Hand2": gdjs.NightCode.GDL_9595Hand2Objects2});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects = Hashtable.newFrom({"button": gdjs.NightCode.GDbuttonObjects2});
+gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595Hand3Objects2Objects = Hashtable.newFrom({"R_Hand3": gdjs.NightCode.GDR_9595Hand3Objects2});
 gdjs.NightCode.asyncCallback13518404 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.NightCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("button"), gdjs.NightCode.GDbuttonObjects3);
@@ -11110,6 +11155,8 @@ elseEventsChainSatisfied = true;
 
 {
 
+gdjs.copyArray(runtimeScene.getObjects("L_Hand2"), gdjs.NightCode.GDL_9595Hand2Objects2);
+gdjs.copyArray(runtimeScene.getObjects("R_Hand3"), gdjs.NightCode.GDR_9595Hand3Objects2);
 gdjs.copyArray(runtimeScene.getObjects("button"), gdjs.NightCode.GDbuttonObjects2);
 
 if (!elseEventsChainSatisfied) {
@@ -11133,6 +11180,14 @@ for (var i = 0, k = 0, l = gdjs.NightCode.GDbuttonObjects2.length;i<l;++i) {
     }
 }
 gdjs.NightCode.GDbuttonObjects2.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.physics3d.areObjectsColliding(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, "Physics3D", gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDL_95959595Hand2Objects2Objects, "Physics3D", true);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.physics3d.areObjectsColliding(gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDbuttonObjects2Objects, "Physics3D", gdjs.NightCode.mapOfGDgdjs_9546NightCode_9546GDR_95959595Hand3Objects2Objects, "Physics3D", true);
+}
+}
 }
 if (!elseEventsChainSatisfied && isConditionTrue_0) {
 
@@ -11441,6 +11496,11 @@ gdjs.copyArray(gdjs.NightCode.GDR_9595Hand3Objects2_1final, gdjs.NightCode.GDR_9
 }
 }
 if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(18469876);
+}
+}
+if (isConditionTrue_0) {
 /* Reuse gdjs.NightCode.GDCNTRLcamObjects2 */
 {for(var i = 0, len = gdjs.NightCode.GDCNTRLcamObjects2.length ;i < len;++i) {
     gdjs.NightCode.GDCNTRLcamObjects2[i].returnVariable(gdjs.NightCode.GDCNTRLcamObjects2[i].getVariables().getFromIndex(0)).add(1);
@@ -11575,6 +11635,11 @@ gdjs.copyArray(gdjs.NightCode.GDHandObjects2_1final, gdjs.NightCode.GDHandObject
 gdjs.copyArray(gdjs.NightCode.GDHand2Objects2_1final, gdjs.NightCode.GDHand2Objects2);
 gdjs.copyArray(gdjs.NightCode.GDL_9595Hand2Objects2_1final, gdjs.NightCode.GDL_9595Hand2Objects2);
 gdjs.copyArray(gdjs.NightCode.GDR_9595Hand3Objects2_1final, gdjs.NightCode.GDR_9595Hand3Objects2);
+}
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(18505324);
 }
 }
 if (isConditionTrue_0) {
@@ -12521,7 +12586,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.userFunc0x9d57d0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x202de88 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const list = runtimeScene.getObjects("gas_mask");
 if (!list || list.length === 0) return;
@@ -12539,7 +12604,7 @@ m._lx = x; m._ly = y; m._lz = z; // موقعیت فریم قبل، روی خود
 
 m.getVariables().get("moved").setNumber(moved ? 1 : 0);
 };
-gdjs.NightCode.userFunc0xfd0c00 = function GDJSInlineCode(runtimeScene) {
+gdjs.NightCode.userFunc0xd04a78 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // جهت شنونده = چرخش gas_mask (هر فریم)
 const list = runtimeScene.getObjects("gas_mask");
@@ -12649,7 +12714,7 @@ let elseEventsChainSatisfied = false;
 {
 
 
-gdjs.NightCode.userFunc0x9d57d0(runtimeScene);
+gdjs.NightCode.userFunc0x202de88(runtimeScene);
 
 }
 
@@ -12657,7 +12722,7 @@ gdjs.NightCode.userFunc0x9d57d0(runtimeScene);
 {
 
 
-gdjs.NightCode.userFunc0xfd0c00(runtimeScene);
+gdjs.NightCode.userFunc0xd04a78(runtimeScene);
 
 }
 
@@ -12724,7 +12789,7 @@ elseEventsChainSatisfied = true;
 
 }
 
-};gdjs.NightCode.userFunc0x2028f28 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1294818 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -13250,7 +13315,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(gdjs
 {
 
 
-gdjs.NightCode.userFunc0x2028f28(runtimeScene);
+gdjs.NightCode.userFunc0x1294818(runtimeScene);
 
 }
 
@@ -13315,7 +13380,7 @@ gdjs.NightCode.eventsList116(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.NightCode.userFunc0x201bfe8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1ec3c00 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -13900,7 +13965,7 @@ gdjs.NightCode.eventsList124 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x201bfe8(runtimeScene);
+gdjs.NightCode.userFunc0x1ec3c00(runtimeScene);
 
 }
 
@@ -14081,7 +14146,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x1f76ca0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1265fe8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -14666,7 +14731,7 @@ gdjs.NightCode.eventsList131 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x1f76ca0(runtimeScene);
+gdjs.NightCode.userFunc0x1265fe8(runtimeScene);
 
 }
 
@@ -14847,7 +14912,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x2025300 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x14d4e10 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -15568,7 +15633,7 @@ gdjs.NightCode.eventsList141 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x2025300(runtimeScene);
+gdjs.NightCode.userFunc0x14d4e10(runtimeScene);
 
 }
 
@@ -15790,7 +15855,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.NightCode.userFunc0x19cc378 = function GDJSInlineCode(runtimeScene) {
+};gdjs.NightCode.userFunc0x1723d20 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ================= تنظیمات (فقط این بخش را عوض کن) =================
 const FREDDY  = "fredBear";
@@ -16511,7 +16576,7 @@ gdjs.NightCode.eventsList151 = function(runtimeScene) {
 {
 
 
-gdjs.NightCode.userFunc0x19cc378(runtimeScene);
+gdjs.NightCode.userFunc0x1723d20(runtimeScene);
 
 }
 
@@ -17241,7 +17306,7 @@ gdjs.copyArray(runtimeScene.getObjects("gas_mask"), gdjs.NightCode.GDgas_9595mas
 }
 }
 {for(var i = 0, len = gdjs.NightCode.GDChika_9595JSObjects1.length ;i < len;++i) {
-    gdjs.NightCode.GDChika_9595JSObjects1[i].getBehavior("VrFollower").SetOffsetZ((( gdjs.NightCode.GDbodyObjects1.length === 0 ) ? 0 :gdjs.NightCode.GDbodyObjects1[0].getBehavior("VrHeadAnchor").HeadsetHeight(null)) + 140, null);
+    gdjs.NightCode.GDChika_9595JSObjects1[i].getBehavior("VrFollower").SetOffsetZ((( gdjs.NightCode.GDbodyObjects1.length === 0 ) ? 0 :gdjs.NightCode.GDbodyObjects1[0].getBehavior("VrHeadAnchor").HeadsetHeight(null)) + 170, null);
 }
 }
 {for(var i = 0, len = gdjs.NightCode.GDChika_9595JSObjects1.length ;i < len;++i) {
