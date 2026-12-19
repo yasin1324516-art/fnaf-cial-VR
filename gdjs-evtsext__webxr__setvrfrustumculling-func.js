@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__setVrFrustumCulling = {};
 gdjs.evtsExt__WebXR__setVrFrustumCulling.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__setVrFrustumCulling.userFunc0xe68330 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__setVrFrustumCulling.userFunc0xc8c900 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 gdjs._webxrVrFrustumCullEnabled = !!eventsFunctionContext.getArgument("Enabled");
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__WebXR__setVrFrustumCulling.eventsList0 = function(runtimeScene, ev
 {
 
 
-gdjs.evtsExt__WebXR__setVrFrustumCulling.userFunc0xe68330(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__setVrFrustumCulling.userFunc0xc8c900(runtimeScene, eventsFunctionContext);
 
 }
 
