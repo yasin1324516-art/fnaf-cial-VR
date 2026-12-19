@@ -9,7 +9,7 @@ gdjs.evtsExt__Light3D__SetLightShadowCountMax = {};
 gdjs.evtsExt__Light3D__SetLightShadowCountMax.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Light3D__SetLightShadowCountMax.userFunc0x196d5a0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__SetLightShadowCountMax.userFunc0x1eda6f0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const value = eventsFunctionContext.getArgument("Value");
 
@@ -32,7 +32,7 @@ let isConditionTrue_0 = false;
 {
 
 
-gdjs.evtsExt__Light3D__SetLightShadowCountMax.userFunc0x196d5a0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Light3D__SetLightShadowCountMax.userFunc0x1eda6f0(runtimeScene, eventsFunctionContext);
 
 }
 

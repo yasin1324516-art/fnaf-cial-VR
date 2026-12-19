@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__onScenePostEvents = {};
 gdjs.evtsExt__WebXR__onScenePostEvents.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__onScenePostEvents.userFunc0xf4ca88 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__onScenePostEvents.userFunc0xf693d0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var tr = runtimeScene.getGame().getRenderer().getThreeRenderer();
 if (!tr || !tr.xr) {
@@ -42,7 +42,7 @@ gdjs.evtsExt__WebXR__onScenePostEvents.eventsList0 = function(runtimeScene, even
 {
 
 
-gdjs.evtsExt__WebXR__onScenePostEvents.userFunc0xf4ca88(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__onScenePostEvents.userFunc0xf693d0(runtimeScene, eventsFunctionContext);
 
 }
 
