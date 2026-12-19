@@ -9,7 +9,7 @@ gdjs.evtsExt__ShakeObject3D__Lacunarity = {};
 gdjs.evtsExt__ShakeObject3D__Lacunarity.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ShakeObject3D__Lacunarity.userFunc0x953f30 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ShakeObject3D__Lacunarity.userFunc0xd27c88 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const name = eventsFunctionContext.getArgument("Name");
 
@@ -20,7 +20,7 @@ gdjs.evtsExt__ShakeObject3D__Lacunarity.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__ShakeObject3D__Lacunarity.userFunc0x953f30(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ShakeObject3D__Lacunarity.userFunc0xd27c88(runtimeScene, eventsFunctionContext);
 
 }
 
