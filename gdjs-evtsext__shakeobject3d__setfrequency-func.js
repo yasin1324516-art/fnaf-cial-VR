@@ -9,7 +9,7 @@ gdjs.evtsExt__ShakeObject3D__SetFrequency = {};
 gdjs.evtsExt__ShakeObject3D__SetFrequency.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ShakeObject3D__SetFrequency.userFunc0x1535d10 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ShakeObject3D__SetFrequency.userFunc0xf60b78 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const name = eventsFunctionContext.getArgument("Name");
 
@@ -20,7 +20,7 @@ gdjs.evtsExt__ShakeObject3D__SetFrequency.eventsList0 = function(runtimeScene, e
 {
 
 
-gdjs.evtsExt__ShakeObject3D__SetFrequency.userFunc0x1535d10(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ShakeObject3D__SetFrequency.userFunc0xf60b78(runtimeScene, eventsFunctionContext);
 
 }
 

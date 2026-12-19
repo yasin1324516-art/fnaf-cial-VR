@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale = {};
 gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale.userFunc0xab5a80 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale.userFunc0xf742e0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 eventsFunctionContext.returnValue = (typeof gdjs._webxrVrCullRadiusScale === 'number') ? gdjs._webxrVrCullRadiusScale : 2.0;
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale.eventsList0 = function(runtimeScen
 {
 
 
-gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale.userFunc0xab5a80(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrFrustumCullRadiusScale.userFunc0xf742e0(runtimeScene, eventsFunctionContext);
 
 }
 
