@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters = {};
 gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters.userFunc0xff81a0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters.userFunc0x8d2698 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 eventsFunctionContext.returnValue = (typeof gdjs._webxrVrCullMarginMeters === 'number') ? gdjs._webxrVrCullMarginMeters : 0.5;
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters.eventsList0 = function(runtimeSce
 {
 
 
-gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters.userFunc0xff81a0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__VrFrustumCullMarginMeters.userFunc0x8d2698(runtimeScene, eventsFunctionContext);
 
 }
 
