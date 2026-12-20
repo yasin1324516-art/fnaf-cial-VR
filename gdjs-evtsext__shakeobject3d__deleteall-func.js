@@ -9,7 +9,7 @@ gdjs.evtsExt__ShakeObject3D__DeleteAll = {};
 gdjs.evtsExt__ShakeObject3D__DeleteAll.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ShakeObject3D__DeleteAll.userFunc0x1e01908 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ShakeObject3D__DeleteAll.userFunc0xd58578 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 gdjs._shakeObjectExtension.noiseManager.deleteAllGenerators();
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__ShakeObject3D__DeleteAll.eventsList0 = function(runtimeScene, even
 {
 
 
-gdjs.evtsExt__ShakeObject3D__DeleteAll.userFunc0x1e01908(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ShakeObject3D__DeleteAll.userFunc0xd58578(runtimeScene, eventsFunctionContext);
 
 }
 
