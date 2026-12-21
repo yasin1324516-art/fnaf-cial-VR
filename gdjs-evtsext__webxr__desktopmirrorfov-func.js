@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__DesktopMirrorFov = {};
 gdjs.evtsExt__WebXR__DesktopMirrorFov.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__DesktopMirrorFov.userFunc0x1f72330 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__DesktopMirrorFov.userFunc0x12f97b8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 eventsFunctionContext.returnValue = (typeof gdjs._webxrVrMirrorFovDeg === 'number') ? gdjs._webxrVrMirrorFovDeg : 75;
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__WebXR__DesktopMirrorFov.eventsList0 = function(runtimeScene, event
 {
 
 
-gdjs.evtsExt__WebXR__DesktopMirrorFov.userFunc0x1f72330(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__DesktopMirrorFov.userFunc0x12f97b8(runtimeScene, eventsFunctionContext);
 
 }
 

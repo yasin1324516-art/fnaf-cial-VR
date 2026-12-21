@@ -149,7 +149,7 @@ gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.idToCallbackMap = new
 gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.userFunc0x19d6f50 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.userFunc0x11b2700 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -166,7 +166,7 @@ gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.eventsList0 = functio
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.GDObjectObjects1;
-gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.userFunc0x19d6f50(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onCreatedContext.userFunc0x11b2700(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -252,7 +252,7 @@ gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.idToCallbackMap = new
 gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.userFunc0x19d7048 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.userFunc0x116a780 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -275,7 +275,7 @@ gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.eventsList0 = functio
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.GDObjectObjects1;
-gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.userFunc0x19d7048(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Wire3D__Wire.Wire.prototype.onDestroyContext.userFunc0x116a780(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -361,7 +361,7 @@ gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.idToCallbackMa
 gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.userFunc0xfb00f0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.userFunc0xe49728 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 var objs = eventsFunctionContext.getObjects("Object");
 var behaviorName = eventsFunctionContext.getBehaviorName("Behavior");
@@ -444,7 +444,7 @@ gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.eventsList0 = 
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.GDObjectObjects1;
-gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.userFunc0xfb00f0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Wire3D__Wire.Wire.prototype.doStepPostEventsContext.userFunc0xe49728(runtimeScene, objects, eventsFunctionContext);
 
 }
 

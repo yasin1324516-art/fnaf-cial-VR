@@ -9,7 +9,7 @@ gdjs.evtsExt__ShakeObject3D__SetSeed = {};
 gdjs.evtsExt__ShakeObject3D__SetSeed.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ShakeObject3D__SetSeed.userFunc0x150f860 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ShakeObject3D__SetSeed.userFunc0x17f1060 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 gdjs._shakeObjectExtension.noiseManager.setSeed(eventsFunctionContext.getArgument("Seed"));
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__ShakeObject3D__SetSeed.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__ShakeObject3D__SetSeed.userFunc0x150f860(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ShakeObject3D__SetSeed.userFunc0x17f1060(runtimeScene, eventsFunctionContext);
 
 }
 
