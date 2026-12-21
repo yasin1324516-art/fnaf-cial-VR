@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__setWorldScale = {};
 gdjs.evtsExt__WebXR__setWorldScale.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__setWorldScale.userFunc0x187afc8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__setWorldScale.userFunc0xd20e18 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var val = eventsFunctionContext.getArgument("WorldScale");
 gdjs._webxrVrWorldScale = (typeof val === 'number' && val > 0) ? val : 100;
@@ -19,7 +19,7 @@ gdjs.evtsExt__WebXR__setWorldScale.eventsList0 = function(runtimeScene, eventsFu
 {
 
 
-gdjs.evtsExt__WebXR__setWorldScale.userFunc0x187afc8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__setWorldScale.userFunc0xd20e18(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep = {};
 gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep.userFunc0xb419f0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep.userFunc0xfc7ea0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var m = eventsFunctionContext.getArgument("Meters");
 gdjs._webxrVrCullNearKeepMeters = (typeof m === 'number' && m >= 0) ? m : 5.0;
@@ -19,7 +19,7 @@ gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep.eventsList0 = function(runtimeScen
 {
 
 
-gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep.userFunc0xb419f0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__SetVrFrustumCullNearKeep.userFunc0xfc7ea0(runtimeScene, eventsFunctionContext);
 
 }
 
