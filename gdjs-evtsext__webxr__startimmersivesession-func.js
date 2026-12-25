@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__startImmersiveSession = {};
 gdjs.evtsExt__WebXR__startImmersiveSession.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__startImmersiveSession.userFunc0x1f5f518 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__startImmersiveSession.userFunc0x1fb1890 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var gameRenderer = runtimeScene.getGame().getRenderer();
 var threeRenderer = gameRenderer && gameRenderer.getThreeRenderer ? gameRenderer.getThreeRenderer() : null;
@@ -182,7 +182,7 @@ gdjs.evtsExt__WebXR__startImmersiveSession.eventsList0 = function(runtimeScene, 
 {
 
 
-gdjs.evtsExt__WebXR__startImmersiveSession.userFunc0x1f5f518(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__startImmersiveSession.userFunc0x1fb1890(runtimeScene, eventsFunctionContext);
 
 }
 

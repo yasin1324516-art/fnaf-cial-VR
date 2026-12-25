@@ -9,7 +9,7 @@ gdjs.evtsExt__WebXR__updateWebXRSupportCache = {};
 gdjs.evtsExt__WebXR__updateWebXRSupportCache.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__WebXR__updateWebXRSupportCache.userFunc0x1beb3e0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__WebXR__updateWebXRSupportCache.userFunc0x1f7b780 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 gdjs._WebXRVRSupported = false;
 if (navigator.xr && navigator.xr.isSessionSupported) {
@@ -27,7 +27,7 @@ gdjs.evtsExt__WebXR__updateWebXRSupportCache.eventsList0 = function(runtimeScene
 {
 
 
-gdjs.evtsExt__WebXR__updateWebXRSupportCache.userFunc0x1beb3e0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__WebXR__updateWebXRSupportCache.userFunc0x1f7b780(runtimeScene, eventsFunctionContext);
 
 }
 
