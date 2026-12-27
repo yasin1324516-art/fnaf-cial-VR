@@ -9,7 +9,7 @@ gdjs.evtsExt__ShakeObject3D__Octaves = {};
 gdjs.evtsExt__ShakeObject3D__Octaves.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ShakeObject3D__Octaves.userFunc0xe90608 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ShakeObject3D__Octaves.userFunc0xfd5f98 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const name = eventsFunctionContext.getArgument("Name");
 
@@ -20,7 +20,7 @@ gdjs.evtsExt__ShakeObject3D__Octaves.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__ShakeObject3D__Octaves.userFunc0xe90608(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ShakeObject3D__Octaves.userFunc0xfd5f98(runtimeScene, eventsFunctionContext);
 
 }
 
